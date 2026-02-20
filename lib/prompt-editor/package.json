@@ -27,7 +27,7 @@
     "clsx": "^2.1.1",
     "cmdk": "^1.0.0",
     "lexical": "^0.17.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lucide-react": "^0.378.0",
     "prosemirror-commands": "^1.6.2",
     "prosemirror-history": "^1.4.1",
@@ -36,7 +36,7 @@
     "prosemirror-model": "^1.23.0",
     "prosemirror-state": "^1.4.3",
     "prosemirror-view": "^1.36.0",
-    "valibot": "1.0.0-beta.9",
+    "valibot": "1.2.0",
     "vscode-uri": "^3.0.8",
     "xstate": "^5.19.0"
   },
